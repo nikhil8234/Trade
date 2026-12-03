@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #0a0e15;
+  --bg-panel: #10161f;
+  --bg-surface: #141b26;
+  --border-line: #1f2835;
+  --text-primary: #e7ecf3;
+  --text-muted: #7f8a9b;
+  --signal-buy: #16c784;
+  --signal-sell: #ea3943;
+  --signal-wait: #f5a524;
+  --accent-cyan: #22d3ee;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    line-height: 1.45;
+    letter-spacing: 0.01em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  * {
+    box-sizing: border-box;
+    min-width: 0;
+  }
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom dark scrollbars for dense trading grids */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232d3d;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}

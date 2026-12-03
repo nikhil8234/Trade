@@ -1,0 +1,6 @@
+{
+  "name": "Signal Desk XM",
+  "description": "Live multi-timeframe technical signal desk and candlestick charting workstation for XM Markets instruments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
